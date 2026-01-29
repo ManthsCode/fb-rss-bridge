@@ -26,7 +26,7 @@ jobs:
 
     - name: Run Scraper
       env:
-        FB_PAGE_NAME: "GitHub" # Change this to the desired page
+        FB_PAGE_NAME: "Halasyimelodie" # Change this to the desired page
       run: |
         python main.py "$FB_PAGE_NAME" --pages 2
 
